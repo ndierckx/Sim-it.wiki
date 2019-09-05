@@ -17,4 +17,19 @@ SVLENGTH : Length of the SV.
 Below you can find an example for each type of SV:
 
 ##### 2.1. Deletions (DEL)
+<pre>
+#CHR     POS     SVLENGTH     TYPE     VARHAP     SEQ
+1        1543    315          DEL      1
+</pre>
 
+##### 2.2. Insertions (INS)
+<pre>
+#CHR     POS     SVLENGTH     TYPE     VARHAP     SEQ
+2        52      30           INS      0/1        5,822152-822182
+</pre>
+
+##### 2.3. Inversions (INV)
+<pre>
+#CHR     POS     SVLENGTH     TYPE     VARHAP     SEQ
+3        78543   45           INV      0
+</pre>
