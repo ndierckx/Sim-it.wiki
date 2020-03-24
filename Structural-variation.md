@@ -10,8 +10,8 @@ There are 6 fields in the variant file, the first 4 are essential.
 
 #CHR &nbsp;&nbsp; POS &nbsp;&nbsp; SVLENGTH &nbsp;&nbsp; TYPE &nbsp;&nbsp; VARHAP &nbsp;&nbsp; SEQ
 
-CHR &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; : Chromosome (when the reference fasta file is not GRCh38 or hg19, use the <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; id in the fasta file for each contig)<br>
+CHR &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; : Chromosome (when the reference fasta file is not GRCh38 or hg19, use the id in <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; the fasta file for each contig)<br>
 POS &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; : Start position of the SV.<br>
 SVLENGTH : Length of the SV.
 
