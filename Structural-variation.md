@@ -13,7 +13,9 @@ There are 6 fields in the variant file, the first 4 are essential.
 CHR &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; : Chromosome (when the reference fasta file is not GRCh38 or hg19, use the id in the fasta file for each contig)<br>
 POS &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; : Start position of the SV.<br>
 SVLENGTH &nbsp;&nbsp;: Length of the SV.<br>
-TYPE &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: Type of the SV (DEL,INS,INV,DUP,CSUB,IDUP,TRA).<br>
+TYPE &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: Type of the SV (DEL, INS, INV, DUP, CSUB, IDUP, TRA).<br>
+VARHAP &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: Genotype of the SV (0, 1, 0/1)<br>
+SEQ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: This can be used with INS, DUP and IDUP. The inserted sequence will be from the given coordinates of the reference (chrom,startpos-endpos).<br>
 
 Below you can find an example for each type of SV:
 
