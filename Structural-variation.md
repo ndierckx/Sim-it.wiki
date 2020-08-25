@@ -15,7 +15,7 @@ POS &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbs
 SVLENGTH &nbsp;&nbsp;: Length of the SV.<br>
 TYPE &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: Type of the SV (DEL, INS, INV, DUP, CSUB, IDUP, TRA).<br>
 VARHAP &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: Genotype of the SV (0, 1, 0/1)<br>
-SEQ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: This can be used with INS, DUP and IDUP. The inserted sequence will be from the given coordinates of the reference (chrom,startpos-endpos).<br>
+SEQ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: This can be used with INS, DUP and IDUP. The inserted sequence will be from the given coordinates of the reference (chrom,startpos-endpos).<br><br>
 
 Below you can find an example for each type of SV:
 
