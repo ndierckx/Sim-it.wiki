@@ -22,7 +22,7 @@ Below you can find an example for each type of SV:
 ##### 2.1. Deletions (DEL)
 <pre>
 #CHR&#9;POS&#9;SVLENGTH&#9;TYPE&#9;VARHAP&#9;SEQ
-1&#9;1543&#9;345&#9;DEL&#9;1
+1&#9;1543&#9;345&#9;DEL&#9;1/1
 </pre>
 
 ##### 2.2. Insertions (INS)
