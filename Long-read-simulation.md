@@ -10,4 +10,8 @@ We provide four **error profiles**:
 
 **4.** PacBio Sequel Hifi reads (error_profile_PB_Sequel_CCS_hifi.txt) <br><br>
 
-**Median length**, **Length range** and **Accuracy** can be adjusted within each error profile (see Config file)
+**Median length**, **Length range** and **Accuracy** can be adjusted within each error profile (see Config file)<br><br>
+
+The **Sequencing depth** can be a fixed value or a sequencing depth profile for each position, obtained by Samtools.
+
+`samtools depth file.bam`
