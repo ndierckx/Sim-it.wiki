@@ -25,10 +25,17 @@ Below you can find an example for each type of SV:
 1&#9;1543&#9;345&#9;DEL&#9;1/1
 </pre>
 
-##### 2.2. Insertions (INS)
+##### 2.2.a Insertions (INS)
 <pre>
 #CHR&#9;POS&#9;SVLENGTH&#9;TYPE&#9;VARHAP&#9;SEQ
 1 &#9;52&#9;30&#9;INS&#9;0/1&#9;5,822152-822182
+</pre>
+
+##### 2.2.b Insertions (INS) with foreign sequence
+<pre>
+#CHR&#9;POS&#9;SVLENGTH&#9;TYPE&#9;VARHAP&#9;SEQ
+1 &#9;52&#9;30&#9;INS&#9;0/1&#9;foreign_sequence1*
+*Must be the header id of the sequence in the 'foreign sequences' file.
 </pre>
 
 ##### 2.3. Inversions (INV)
